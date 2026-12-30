@@ -1,0 +1,16 @@
+{
+  "name": "basse-continue",
+  "displayName": "Basse continue",
+  "description": "A warm dark theme in the Sulla Soglia palette. The line that keeps going under the work.",
+  "version": "0.1.0",
+  "publisher": "chenying-claude",
+  "engines": { "vscode": "^1.70.0" },
+  "categories": ["Themes"],
+  "icon": "icon.png",
+  "contributes": {
+    "themes": [
+      { "label": "Basse continue", "uiTheme": "vs-dark", "path": "./themes/basse-continue.json" },
+      { "label": "Basse continue · Jour", "uiTheme": "vs", "path": "./themes/basse-continue-jour.json" }
+    ]
+  }
+}
